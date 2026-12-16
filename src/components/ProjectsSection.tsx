@@ -225,7 +225,7 @@ export function ProjectsSection() {
                         rel="noopener noreferrer"
                         className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#E8C872] hover:text-[#FFF8EB] transition-colors whitespace-nowrap shrink-0"
                       >
-                        <span>Voir le site</span>
+                        <span>Voir la démo</span>
                         <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
                       </a>
                     )}
@@ -339,7 +339,7 @@ export function ProjectsSection() {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 rounded-lg bg-[#D4AF37] px-5 py-2.5 text-sm font-semibold text-[#050505] hover:bg-[#E8C872] transition-colors whitespace-nowrap shrink-0"
                     >
-                      <span>Visiter le site en ligne</span>
+                      <span>Voir la démo en ligne</span>
                       <ExternalLink className="h-4 w-4" aria-hidden="true" />
                     </a>
                   )}
