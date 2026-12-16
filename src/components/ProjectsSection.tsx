@@ -218,15 +218,17 @@ export function ProjectsSection() {
 
                   {/* Direct Action Links */}
                   <div className="mt-6 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
-                    <a
-                      href={project.vercelUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#E8C872] hover:text-[#FFF8EB] transition-colors whitespace-nowrap shrink-0"
-                    >
-                      <span>Voir le site</span>
-                      <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-                    </a>
+                    {project.vercelUrl && (
+                      <a
+                        href={project.vercelUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#E8C872] hover:text-[#FFF8EB] transition-colors whitespace-nowrap shrink-0"
+                      >
+                        <span>Voir le site</span>
+                        <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                      </a>
+                    )}
 
                     <div className="flex items-center gap-4">
                       <a
@@ -330,15 +332,17 @@ export function ProjectsSection() {
                 </ul>
 
                 <div className="mt-8 flex flex-wrap items-center gap-4">
-                  <a
-                    href={selectedProject.vercelUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-lg bg-[#D4AF37] px-5 py-2.5 text-sm font-semibold text-[#050505] hover:bg-[#E8C872] transition-colors whitespace-nowrap shrink-0"
-                  >
-                    <span>Visiter le site en ligne</span>
-                    <ExternalLink className="h-4 w-4" aria-hidden="true" />
-                  </a>
+                  {selectedProject.vercelUrl && (
+                    <a
+                      href={selectedProject.vercelUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 rounded-lg bg-[#D4AF37] px-5 py-2.5 text-sm font-semibold text-[#050505] hover:bg-[#E8C872] transition-colors whitespace-nowrap shrink-0"
+                    >
+                      <span>Visiter le site en ligne</span>
+                      <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                    </a>
+                  )}
                   <a
                     href={selectedProject.githubUrl}
                     target="_blank"
